@@ -36,8 +36,9 @@ services:
       - GITEA__database__NAME=${POSTGRES_DB}
       - GITEA__database__USER=${POSTGRES_USER}
       - GITEA__database__PASSWD=${POSTGRES_PASSWORD}
-      - GITEA__server__START_SSH_SERVER=false
+      - GITEA__server__START_SSH_SERVER=true
       - GITEA__server__SSH_PORT=2222
+      - GITEA__server__SSH_LISTEN_PORT=2222
       - GITEA__service__DISABLE_REGISTRATION=true
       - GITEA__openid__ENABLE_OPENID_SIGNUP=false
     restart: unless-stopped
